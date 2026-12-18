@@ -1,0 +1,30 @@
+1.Write a Python program to find the sum of numbers from N to 1 using recursion.
+2.Write a Python program to print the multiplication table of a given number using recursion.
+3.Write a Python program to find the square of a number using recursion (without using the ** operator).
+4.Write a Python program to find the remainder of two numbers using recursion (without using the % operator).
+5.Write a Python program to check whether a number is a perfect number using recursion.
+6. Write a Python program to count the number of digits in a given number using recursion.
+7. Write a Python program to find the product of digits of a number using recursion.
+8. Write a Python program to calculate the power of a number (xⁿ) using recursion.
+9. Write a Python program to print all even numbers from 1 to N using recursion.
+10. Write a Python program to print all odd numbers from 1 to N using recursion.
+11. Write a Python program to reverse a number using recursion.
+12. Write a Python program to check whether a number is a palindrome using recursion.
+13. Write a Python program to find the GCD of two numbers using recursion.
+14. Write a Python program to find the LCM of two numbers using recursion.
+15. Write a Python program to generate the Fibonacci series using recursion.
+16. Write a Python program to find the Nth Fibonacci number using recursion.
+17. Write a Python program to find the largest element in a list using recursion.
+18. Write a Python program to find the smallest element in a list using recursion.
+19. Write a Python program to calculate the sum of all elements in a list using recursion.
+20. Write a Python program to check whether a string is a palindrome using recursion.
+21. Write a Python program to reverse a string using recursion.
+22. Write a Python program to count the number of vowels in a string using recursion.
+23. Write a Python program to find the first occurrence of an element in a list using recursion.
+24. Write a Python program to find the last occurrence of an element in a list using recursion.
+25. Write a Python program to check whether a given number is prime using recursion.
+26. Write a Python program to perform binary search using recursion.
+27. Write a Python program to find the sum of even digits in a number using recursion.
+28. Write a Python program to convert a decimal number into binary using recursion.
+29. Write a Python program to solve the Tower of Hanoi problem using recursion.
+30. Write a Python program to generate all possible permutations of a given string using recursion.
