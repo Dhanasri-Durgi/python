@@ -1,0 +1,55 @@
+1.why we are shifting from pop to oops?
+2.what is meant by oops?
+3.what is meant by class, objects, attributes, methods, encapsulation, inheritence, polymorphism, abstraction?
+
+
+1.We shift from POP to OOP because OOP allows us to model real-world entities as objects and organize their data and 
+behaviours together, making complex applications easier to develop, maintain, and reuse.
+
+
+2.OOP is a programming approach that represents real-world entities as objects by combining their data and behaviour,
+helping us build reusable, organized, and maintainable applications.
+
+3.Class is a blueprint which consists of attributes and methods
+
+Object is an instance of a class for example an user is an instance of any applications
+
+Attributes are the variables that represent the properties or characteristics of an object.
+
+Methods are functions that are defined inside a class. They represent the actions or behaviours of an object.
+
+Encapsulation: provides security and wrapping or binding data into a single unit
+    example:linkedin profile photo
+    public
+    private
+    protected
+
+Inheritence: process of extracting properties from parent class to child class
+    example:version updation
+
+Polymorphism:same method performing different behaviour or actions
+    example: youtube premium and non-premium users
+
+Abstraction:hiding the complexity and showing only required details
+    example:transaction gateway
+
+
+
+Two types of Attributes:
+1.Class Attributes:
+    the attributes that are defined inside the class
+2.Instance Attributes:
+    the attributes that are defined outside the class or defined by the object
+
+
+Three types of methods:
+1.Class method:it deals with the class attributes and it needs decorator as @classmethod and it needs 1st argument as cls
+2.Instance method:it deals with the instance attributes and it doesnot needs decorator  and it needs 1st argument as self
+3.Static method:it is a helper function which does not deal with any class and instance attributes so we need decorator as @staticmethod
+
+here we are using self and cls to know the object who is using
+
+Constructor:
+    constructor is a special method which will be called whenever the object is created and the parameter are passed while calling a class
+    constructor is written as __init__()
+
