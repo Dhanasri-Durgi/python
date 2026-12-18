@@ -1,0 +1,11 @@
+A module is a small, independent part of a larger program that performs a specific task or set of related tasks.
+
+In simple words, instead of writing an entire program in one file, we divide the program into smaller parts called modules, where each module handles a particular responsibility.
+1. Why do we need modules?
+Modules are used for the following reasons:
+1. Code Reusability: We can write code once and use it in multiple programs.
+2. Code Organization: We can divide a large program into smaller, organized files.
+3. Easy Maintenance: If an error occurs, we can identify and fix it easily.
+4. Readability: Code becomes easier to understand.
+5. Avoid Code Duplication: We don't need to write the same code repeatedly.
+6. Easy Testing: We can test individual modules separately.
