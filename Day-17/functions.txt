@@ -1,0 +1,27 @@
+FUNCTIONS
+Function is a block of reusable code that performs a specific task whenever we calls it.
+
+Features:
+>Modularity
+>Maintainability
+>Reusability
+
+
+
+Types-of functions:
+1.BUilt-in functions:
+    These are pre-defined function such as sum(), min(), max(), sorted(), add(), append(), split() etc..
+2.User-defined functions:
+    These functions are defined by the user
+
+
+Types-of arguments:
+1.Positional arguments:
+    However you give the values it just simply maps as you given.  bcoz it depends on the positions
+2.Keyword arguments:
+    However you give the values it maps correctly bcoz it depends on the keywords used
+3.Default arguments:
+    these arguments should be placed at the end of the arguments and whenever we have not given any value to the default argument then it will print the value that is given as the default value otherwise it print as the error
+4.Variable length arguments:
+    >when we are not sure about the length of the positional arguments that are we are using then we need to use this variable length arguments with single * and they will store in tuple
+    >for keyword arguments use double ** and they will store in dictonary
